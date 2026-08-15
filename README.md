@@ -1,4 +1,5 @@
 
+
 <a name="readme-top"></a>
 
 <p  align="center"><img width="600px" src="https://github.com/BinaryBeast007/browser-password-decryptor/blob/main/assets/BrowserPasswordDecryptor.gif"></p>
@@ -109,7 +110,7 @@ To use Browser Password Decryptor, you will need to set up a Mailtrap account wi
 4.  **Configure `main.py`**
     
     -   Navigate to the `src` folder
-    -   Inside the `main` method, look for the lines where `EMAIL` and `PASSWORD` are defined.
+    -   Inside the `main` method, look for the lines where `EMAIL` and `PASSWORD` are defined. Also, in `utils.py`, replace `receiver_email` with the desired recipient email address.
     -   Copy the previously obtained Mailtrap SMTP username and password.
     -   Replace `EMAIL` with the Mailtrap SMTP username and `PASSWORD` with the Mailtrap SMTP password.
     
@@ -250,4 +251,3 @@ Always use this tool responsibly and respect the privacy and security of others.
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/BinaryBeast007/browser-password-decryptor/blob/main/LICENSE) file for details.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
-
